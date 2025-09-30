@@ -1,31 +1,64 @@
-✈️ British Airways Reviews Dashboard
+# ✈️ British Airways Reviews Dashboard
 
-Overview
+> An interactive Tableau dashboard analyzing British Airways customer reviews with enriched geographic insights
 
-Interactive Tableau dashboard analyzing British Airways customer reviews, enriched with country data.
-This project was built to get hands-on experience with Tableau, as I had already been working with Power BI.
+![Dashboard Preview](https://github.com/user-attachments/assets/d9b47862-7c2e-4eb2-86ab-2b474552f1f9)
 
-<img width="1199" height="697" alt="image" src="https://github.com/user-attachments/assets/d9b47862-7c2e-4eb2-86ab-2b474552f1f9" />
+## 🎯 Overview
 
+This project provides comprehensive analysis of British Airways customer feedback through an interactive Tableau dashboard. Built as a hands-on learning experience to expand my data visualization toolkit beyond Power BI, it transforms raw review data into actionable insights with geographic context.
 
-Data
+## 📊 Data Sources
 
-Reviews dataset: ba_reviews.csv (1324 reviews)
+The dashboard integrates two key datasets:
 
-Countries dataset: countries.csv (mapped to reviews for geo analysis)
+- **`ba_reviews.csv`** – 1,324 customer reviews with detailed ratings and metadata
+- **`countries.csv`** – Geographic reference data for spatial analysis
 
-Ratings:
+### Rating System
 
-Overall Rating: 1–10
+| Metric | Scale | Notes |
+|--------|-------|-------|
+| Overall Rating | 1–10 | Primary satisfaction measure |
+| Sub-metrics | 1–5 | Seat Comfort, Food & Beverages, Entertainment, etc. |
+| Missing Data | -1 | Indicates no rating provided |
 
-Sub-metrics (Seat Comfort, Food & Beverages, etc.): 1–5 (-1 = no rating)
+## ✨ Key Features
 
-Features
+### Interactive Filtering
+- **Traveller Type** – Business, leisure, family segments
+- **Seat Type** – Economy, Premium Economy, Business, First Class
+- **Aircraft** – Filter by specific aircraft models
+- **Continent** – Regional analysis capabilities
 
-Country-level mapping of reviews
+### Dynamic Visualizations
+- **Metric Switcher** – Toggle between Overall Rating and individual sub-metrics (Comfort, Food, Entertainment)
+- **Temporal Analysis** – Monthly trend tracking
+- **Geographic Distribution** – Country-level review mapping
+- **Aircraft Comparison** – Performance metrics by plane type
 
-Filters by traveller type, seat type, aircraft, continent
+### Visual Components
+- Country heatmaps showing review distribution
+- Time series charts for trend analysis
+- Comparative views across aircraft types
+- Multi-dimensional filtering for deep-dive analysis
 
-Metric switcher (Overall Rating, Comfort, Food, etc.)
+## 🚀 Purpose
 
-Visualizations by month, country, and aircraft
+This dashboard was developed to:
+- Gain practical experience with Tableau after working extensively with Power BI
+- Explore geographic data visualization techniques
+- Build skills in creating interactive, user-friendly analytics interfaces
+- Demonstrate data storytelling with customer feedback data
+
+## 💡 Use Cases
+
+- Identify service quality trends over time
+- Compare customer satisfaction across aircraft types
+- Analyze geographic patterns in customer feedback
+- Benchmark sub-metrics to identify improvement areas
+- Support data-driven decision making for service enhancements
+
+---
+
+**Built with Tableau** | Data visualization practice project
